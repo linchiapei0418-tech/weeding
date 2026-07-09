@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡綸 & 林嘉珮 婚禮邀請函 | Wedding Invitation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Noto+Serif+TC:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        morandiGold: '#d4a373',  // 暖陽金色
+                        morandiGreen: '#8da399', // 莫蘭迪灰綠
+                        warmGray: '#fdfbf7',     // 極致暖灰/象牙白
+                        clay: '#b58253',         // 深暖色調
+                    },
+                    fontFamily: {
+                        en: ['"Cormorant Garamond"', 'serif'],
+                        zh: ['"Noto Serif TC"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* 手機版關鍵字不自動斷行跑版專用樣式 */
+        .no-wrap {
+            white-space: nowrap !important;
+            display: inline-block;
+        }
+        
+        /* 毛玻璃質感 */
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* 微光柔和陰影 */
+        .soft-shadow {
+            box-shadow: 0 10px 30px -5px rgba(141, 163, 153, 0.12), 0 5px 15px -3px rgba(212, 163, 115, 0.08);
+        }
+
+        /* 呼吸微光動畫效果 */
+        @keyframes shimmer {
+            0%, 100% { box-shadow: 0 10px 30px -5px rgba(141, 163, 153, 0.12); }
+            50% { box-shadow: 0 12px 35px 2px rgba(212, 163, 115, 0.2); }
+        }
+        .shimmer-card {
+            animation: shimmer 6s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="font-zh bg-warmGray text-gray-800 selection:bg-morandiGold/20 overflow-x-hidden">
+
+    <nav class="glassmorphism fixed top-0 left-0 w-full z-50 py-4 px-6 md:px-12 transition-all duration-300">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <!-- 品牌字標 -->
+            <a href="#" class="font-en text-xl md:text-2xl font-light tracking-[0.2em] text-morandiGold">
+                T & L
+            </a>
+            <!-- 導航選單 (已全數替換為典雅中文字義) -->
+            <div class="flex space-x-6 md:space-x-10 text-xs md:text-sm tracking-[0.15em] font-medium text-gray-600">
+                <a href="#about" class="hover:text-morandiGold transition-colors duration-300">關於我們</a>
+                <a href="#details" class="hover:text-morandiGold transition-colors duration-300">婚禮詳情</a>
+                <a href="#reply" class="hover:text-morandiGold transition-colors duration-300 font-semibold text-morandiGold">出席回函</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-screen w-full flex flex-col justify-end items-center text-center pb-24 md:pb-32 px-4 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- 封面圖網址 -->
+            <img src="https://i.postimg.cc/mDch2Rpf/1-4.jpg" alt="Wedding Cover" class="w-full h-full object-cover brightness-[0.85]">
+            <!-- 靜雅漸層疊加 -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
+        </div>
+
+        <!-- 封面主文字內容 -->
+        <div class="relative z-10 text-white animate-fade-in-up">
+            <span class="font-en text-lg md:text-xl tracking-[0.4em] uppercase block mb-4 text-white/90">The Wedding Invitation</span>
+            <h1 class="font-en text-5xl md:text-7xl font-extralight tracking-[0.2em] mb-4">蔡 綸 <span class="text-3xl md:text-5xl font-zh align-middle mx-1">&</span> 林嘉珮</h1>
+            <p class="font-zh text-sm md:text-base tracking-[0.3em] font-light max-w-xl mx-auto mt-6 leading-loose px-4">
+                期待您能來我們的莊園婚禮，<br class="md:hidden">一同見證美好時刻
+            </p>
+            <div class="mt-8">
+                <a href="#reply" class="inline-block border border-white/60 hover:border-white hover:bg-white hover:text-gray-900 transition-all duration-500 rounded-full px-8 py-2 text-xs tracking-[0.2em]">
+                    填寫出席回函
+                </a>
+            </div>
+        </div>
+        
+        <!-- 下滑指示 -->
+        <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+            <svg class="w-5 h-5 text-white/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </header>
+
+    <section id="about" class="py-24 px-4 max-w-4xl mx-auto text-center">
+        <span class="font-en text-xs md:text-sm tracking-[0.4em] text-morandiGold uppercase block mb-2">Countdown To Our Big Day</span>
+        <h2 class="font-zh text-2xl md:text-3xl tracking-[0.25em] font-medium text-gray-800 mb-4">期待相聚時刻</h2>
+        <div class="w-12 h-[1px] bg-morandiGold/60 mx-auto mb-12"></div>
+        
+        <p class="font-zh text-sm md:text-base leading-loose text-gray-600 mb-16 max-w-2xl mx-auto px-4">
+            因為有您在生命中的陪伴與祝福，<br>
+            才拼湊出我們最完美的愛情地圖。<br>
+            誠摯邀請您與我們漫步於夢幻莊園，分享最真摯的喜悅與溫暖。
+        </p>
+
+        <!-- 獨立白色微光卡片與優雅細線 -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-3xl mx-auto px-4">
+            <!-- 天數卡片 -->
+            <div class="bg-white/95 rounded-2xl px-6 py-5 flex items-center justify-between soft-shadow border border-white/80 shimmer-card">
+                <span class="text-4xl md:text-5xl font-en text-morandiGold font-light tracking-tight" id="days">00</span>
+                <div class="h-10 w-[1.5px] bg-gray-200/80 mx-2"></div>
+                <div class="flex flex-col text-left">
+                    <span class="font-en text-xs uppercase tracking-widest text-morandiGreen font-semibold">Days</span>
+                    <span class="text-[10px] text-gray-400 font-zh mt-0.5">天</span>
+                </div>
+            </div>
+            <!-- 小時卡片 -->
+            <div class="bg-white/95 rounded-2xl px-6 py-5 flex items-center justify-between soft-shadow border border-white/80 shimmer-card">
+                <span class="text-4xl md:text-5xl font-en text-morandiGold font-light tracking-tight" id="hours">00</span>
+                <div class="h-10 w-[1.5px] bg-gray-200/80 mx-2"></div>
+                <div class="flex flex-col text-left">
+                    <span class="font-en text-xs uppercase tracking-widest text-morandiGreen font-semibold">Hours</span>
+                    <span class="text-[10px] text-gray-400 font-zh mt-0.5">時</span>
+                </div>
+            </div>
+            <!-- 分鐘卡片 -->
+            <div class="bg-white/95 rounded-2xl px-6 py-5 flex items-center justify-between soft-shadow border border-white/80 shimmer-card">
+                <span class="text-4xl md:text-5xl font-en text-morandiGold font-light tracking-tight" id="minutes">00</span>
+                <div class="h-10 w-[1.5px] bg-gray-200/80 mx-2"></div>
+                <div class="flex flex-col text-left">
+                    <span class="font-en text-xs uppercase tracking-widest text-morandiGreen font-semibold">Mins</span>
+                    <span class="text-[10px] text-gray-400 font-zh mt-0.5">分</span>
+                </div>
+            </div>
+            <!-- 秒數卡片 -->
+            <div class="bg-white/95 rounded-2xl px-6 py-5 flex items-center justify-between soft-shadow border border-white/80 shimmer-card">
+                <span class="text-4xl md:text-5xl font-en text-morandiGold font-light tracking-tight" id="seconds">00</span>
+                <div class="h-10 w-[1.5px] bg-gray-200/80 mx-2"></div>
+                <div class="flex flex-col text-left">
+                    <span class="font-en text-xs uppercase tracking-widest text-morandiGreen font-semibold">Secs</span>
+                    <span class="text-[10px] text-gray-400 font-zh mt-0.5">秒</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="details" class="py-24 bg-gradient-to-b from-white to-warmGray px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="font-en text-xs md:text-sm tracking-[0.4em] text-morandiGold uppercase block mb-2">Wedding Schedule</span>
+                <h2 class="font-zh text-2xl md:text-3xl tracking-[0.25em] font-medium text-gray-800 mb-4">婚禮詳情</h2>
+                <div class="w-12 h-[1px] bg-morandiGold/60 mx-auto"></div>
+            </div>
+
+            <!-- 垂直 V-Card 設計 -->
+            <div class="flex flex-col space-y-10 max-w-2xl mx-auto">
+                <!-- 儀式卡片 -->
+                <div class="bg-white rounded-2xl p-8 md:p-10 soft-shadow border-t-4 border-morandiGold transition-all duration-300 hover:translate-y-[-4px]">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="text-xs uppercase tracking-[0.2em] text-morandiGold font-en font-bold mb-3">Ceremony</div>
+                        <h3 class="font-zh text-xl font-semibold text-gray-800 mb-6">【 證婚儀式 】</h3>
+                        <div class="w-8 h-[1px] bg-gray-200 mb-6"></div>
+                        <div class="space-y-3 font-zh text-sm text-gray-600 leading-relaxed">
+                            <p><span class="font-semibold text-gray-800">日期：</span>2026年11月22日 星期日</p>
+                            <p><span class="font-semibold text-gray-800">時間：</span>16:00 入場 | 16:30 儀式開始</p>
+                            <p><span class="font-semibold text-gray-800">地點：</span><span class="no-wrap">台南 W'SECRET 莊園</span></p>
+                            <p><span class="font-semibold text-gray-800">地址：</span><span class="no-wrap">台南市仁德區太子路77號</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 晚宴卡片 -->
+                <div class="bg-white rounded-2xl p-8 md:p-10 soft-shadow border-t-4 border-morandiGreen transition-all duration-300 hover:translate-y-[-4px]">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="text-xs uppercase tracking-[0.2em] text-morandiGreen font-en font-bold mb-3">Banquet</div>
+                        <h3 class="font-zh text-xl font-semibold text-gray-800 mb-6">【 晚宴資訊 】</h3>
+                        <div class="w-8 h-[1px] bg-gray-200 mb-6"></div>
+                        <div class="space-y-3 font-zh text-sm text-gray-600 leading-relaxed">
+                            <p><span class="font-semibold text-gray-800">時間：</span>17:30 入場 | 18:00 晚宴開始</p>
+                            <p><span class="font-semibold text-gray-800">地點：</span><span class="no-wrap">台南 W'SECRET 莊園</span></p>
+                            <p><span class="font-semibold text-gray-800">地址：</span><span class="no-wrap">台南市仁德區太子路77號</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-2xl mx-auto mt-12 px-2">
+                <div class="border border-gray-200/80 rounded-2xl overflow-hidden bg-white soft-shadow">
+                    <button class="w-full flex justify-between items-center px-6 py-5 text-left text-gray-800 hover:bg-gray-50/50 transition-colors focus:outline-none" onclick="toggleAccordion('directions-panel')">
+                        <span class="font-zh text-sm md:text-base font-semibold tracking-wider flex items-center gap-2">
+                            <svg class="w-5 h-5 text-morandiGold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            交通指引指南 Directions
+                        </span>
+                        <svg id="accordion-arrow" class="w-5 h-5 text-gray-400 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    
+                    <div id="directions-panel" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-gray-50/30">
+                        <div class="p-6 border-t border-gray-100 space-y-6 text-sm text-gray-600 font-zh leading-relaxed">
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2 flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-morandiGold"></span> 自行開車前往
+                                </h4>
+                                <p>國道1號於<span class="no-wrap">台南交流道</span>出口下，朝仁德/台南方向行駛，接至<span class="no-wrap">太子路</span>即可抵達<span class="no-wrap">台南 W'SECRET 莊園</span>。現場設有專屬禮賓停車場。</p>
+                            </div>
+                            <div class="border-t border-gray-100 pt-4">
+                                <h4 class="font-semibold text-gray-800 mb-2 flex items-center gap-2">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-morandiGreen"></span> 搭乘大眾運輸
+                                </h4>
+                                <ul class="list-none space-y-1 pl-4">
+                                    <li>高鐵：至<span class="no-wrap">高鐵台南站</span>下車，轉搭計程車約 <span class="no-wrap">15 分鐘</span> 即可抵達。</li>
+                                    <li>台鐵：至<span class="no-wrap">台南火車站</span>下車，建議轉搭計程車前往，車程約 <span class="no-wrap">20 分鐘</span>。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reply" class="py-24 px-4 bg-white">
+        <div class="max-w-xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="font-en text-xs md:text-sm tracking-[0.4em] text-morandiGold uppercase block mb-2">Reply Form</span>
+                <h2 class="font-zh text-2xl md:text-3xl tracking-[0.25em] font-medium text-gray-800 mb-4">出席回函</h2>
+                <div class="w-12 h-[1px] bg-morandiGold/60 mx-auto"></div>
+                <p class="text-xs text-gray-400 font-zh mt-3">為方便統計人數與準備菜餚，請於 2026/10/22 前填妥此回函。</p>
+            </div>
+
+            <!-- 5. 隱藏式 Iframe 提交技術 -->
+            <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="handleIFrameLoad()"></iframe>
+
+            <!-- Google Form 連結與純空輸入欄位 (嚴格無 AAAA 預填) -->
+            <form action="https://docs.google.com/forms/d/e/1FAIpQLSfEPos4jrB2jq_eZVBoKgq0BBmM0TqkEpuOof3k7GCAYzoqKw/formResponse" method="POST" target="hidden_iframe" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                
+                <!-- 4. 中英雙語標籤，且輸入框皆為空白 -->
+                <div>
+                    <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                        姓名 <span class="font-en text-[10px] text-gray-400 ml-1">NAME</span>
+                    </label>
+                    <input type="text" name="entry.1018804860" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all" placeholder="請輸入您的姓名">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                        聯絡電話 <span class="font-en text-[10px] text-gray-400 ml-1">PHONE NUMBER</span>
+                    </label>
+                    <input type="tel" name="entry.1221773032" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all" placeholder="請輸入聯絡電話">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                        出席意願 <span class="font-en text-[10px] text-gray-400 ml-1">ATTENDANCE</span>
+                    </label>
+                    <!-- 下拉選單保持純中文 -->
+                    <select name="entry.1747808298" required class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all">
+                        <option value="為你們祝福，我們會準時出席">為你們祝福，我們會準時出席</option>
+                        <option value="不克前往，但心意不減">不克前往，但心意不減</option>
+                    </select>
+                </div>
+
+                <!-- 8. 智能表單邏輯：出席人數連動 (影響下方飲食與安全椅欄位顯示) -->
+                <div>
+                    <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                        出席人數（含本人） <span class="font-en text-[10px] text-gray-400 ml-1">GUEST COUNT</span>
+                    </label>
+                    <select id="guest_count_select" name="entry.1848529267" onchange="toggleConditionalFields(this.value)" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all">
+                        <option value="0">0 (不克前往 / 僅送心意)</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+
+                <!-- 只有在出席人數大於 0 時，才顯示下方飲食與兒童椅需求 -->
+                <div id="conditional_fields" class="hidden space-y-6 pt-4 border-t border-dashed border-gray-200/80">
+                    <div>
+                        <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                            飲食需求 <span class="font-en text-[10px] text-gray-400 ml-1">DIETARY REQUIREMENTS</span>
+                        </label>
+                        <input type="text" name="entry.1745494297" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all" placeholder="例如：1人全素 / 1人海鮮過敏，若無請填「無」">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                            是否需要兒童座椅 <span class="font-en text-[10px] text-gray-400 ml-1">CHILD SEAT REQUIRED</span>
+                        </label>
+                        <select name="entry.1557993077" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all">
+                            <option value="不需要">不需要</option>
+                            <option value="需要 1 張">需要 1 張</option>
+                            <option value="需要 2 張">需要 2 張</option>
+                            <option value="需要 3 張">需要 3 張</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 留言祝福 -->
+                <div>
+                    <label class="block text-xs font-semibold tracking-widest text-gray-700 uppercase mb-2">
+                        給新人的悄悄話 <span class="font-en text-[10px] text-gray-400 ml-1">BLESSING MESSAGE</span>
+                    </label>
+                    <textarea name="entry.1706240212" rows="3" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-morandiGold focus:ring-1 focus:ring-morandiGold transition-all" placeholder="寫下對新人的祝福吧..."></textarea>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-morandiGold text-white hover:bg-clay text-sm font-semibold tracking-widest py-4 px-6 rounded-full soft-shadow hover:translate-y-[-2px] active:translate-y-[0px] transition-all duration-300">
+                        確認送出 SUBMIT
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-warmGray border-t border-gray-100 text-center text-gray-400 text-xs tracking-widest font-light">
+        <p class="font-en mb-2">TSAI LUN & LIN CHIA-PEI</p>
+        <p class="font-zh">蔡 綸 & 林嘉珮 婚禮邀請函 &copy; 2026. All Rights Reserved.</p>
+    </footer>
+
+    <div id="success_modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm transition-opacity duration-300">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-8 text-center soft-shadow border border-gray-100 transform scale-95 transition-transform duration-300">
+            <div class="w-16 h-16 bg-morandiGreen/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg class="w-8 h-8 text-morandiGreen" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <h4 class="font-zh text-lg font-semibold text-gray-800 mb-2">回函送出成功！</h4>
+            <p class="font-zh text-xs text-gray-500 leading-relaxed mb-6">
+                我們已經收到您的祝福與回覆，<br>期待在 2026 年 11 月 22 日與您相見！
+            </p>
+            <button onclick="closeSuccessModal()" class="w-full bg-morandiGreen text-white py-3 rounded-full text-xs font-semibold tracking-wider hover:bg-morandiGreen/90 transition-colors">
+                好 的
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // 1. 紀錄表單是否提交狀態
+        let formSubmitted = false;
+
+        // 2. 倒數計時器 (目標：2026 年 11 月 22 日 16:30)
+        const weddingDate = new Date("November 22, 2026 16:30:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            if (distance < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) /
